@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vaishali! 💖</title>
+    <!-- Google Fonts for cute rounded typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Sparkles Canvas (Winter Snow/Wind overlay) -->
+    <canvas id="sparkle-canvas"></canvas>
+
+    <!-- Music Control -->
+    <button id="music-toggle" class="music-btn hidden" aria-label="Toggle Music">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- PAGE 1: Welcome Celebration Screen -->
+    <div id="page-1" class="screen active">
+        <div class="intro-toy-bg"></div>
+        <div class="card celebration-card">
+            <div class="heart-pulse">💖</div>
+            <h1 class="welcome-text">Happy Birthday Vaishali,<br>today is all about celebrating you and the joy you bring to my life</h1>
+            <div class="page1-btn-group">
+                <button id="btn-start" class="btn btn-primary">lets start the celebration ✨</button>
+                <button id="btn-no-mood" class="btn btn-secondary">Not in mood 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 2: Beating Heart, Canvas Tree, and Winter Transition -->
+    <div id="page-2" class="screen">
+        <div class="tree-container">
+            <!-- Tree Canvas Wrapper -->
+            <div class="canvas-wrapper">
+                <canvas id="tree-canvas"></canvas>
+                
+                <!-- Beating Heart layered directly over the canvas bottom center trunk origin -->
+                <div id="beating-heart-container">
+                    <div id="beating-heart" class="heart-shape">
+                        <span class="heart-text">click me</span>
+                    </div>
+                </div>
+
+                <div id="tree-cue" class="tree-click-cue hidden">Touch the tree to shake it 🌳</div>
+            </div>
+
+            <!-- Real-time Stats Card -->
+            <div class="stats-card hidden" id="stats-card">
+                <h2 class="stats-title">Vaishali's Birthday Magic ✨</h2>
+                <p class="stats-text">The world just got luckier since</p>
+                <div class="counter-display">
+                    <span id="hours-count">0</span> <small>hours</small>
+                    <span id="minutes-count">0</span> <small>minutes</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 3: Video 1 Screen (birthday.mp4) -->
+    <div id="page-3" class="screen">
+        <div class="video-wrapper">
+            <video id="bday-video" src="birthday.mp4" playsinline></video>
+            <div class="video-overlay" id="video-overlay">
+                <span class="play-icon">▶</span>
+                <p>Click to Play Video 🎬</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 4: Selfie and Pickup line Screen (shows for 7 seconds) -->
+    <div id="page-4" class="screen">
+        <div class="selfie-card">
+            <img class="selfie-img" src="selfie.jpeg" alt="Selfie">
+            <p class="pickup-line">Madam Ji are you from Uttar Pradesh because I'm gonna try my luckNow</p>
+        </div>
+    </div>
+
+    <!-- PAGE 5: Video 2 Screen (video1.mp4) -->
+    <div id="page-5" class="screen">
+        <div class="video-wrapper">
+            <video id="video1" src="video1.mp4" playsinline></video>
+            <div class="video-overlay" id="video1-overlay">
+                <span class="play-icon">▶</span>
+                <p>Click to Play Video 1 🎬</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 6: Video 3 Screen (video2.mp4) -->
+    <div id="page-6" class="screen">
+        <div class="video-wrapper">
+            <video id="video2" src="video2.mp4" playsinline></video>
+            <div class="video-overlay" id="video2-overlay">
+                <span class="play-icon">▶</span>
+                <p>Click to Play Video 2 🎬</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
